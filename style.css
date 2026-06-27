@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #0984e3); 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #2d3436;
+}
+
+
+div {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 320px;
+    margin: 10px; 
+    transition: transform 0.3s ease;
+}
+
+
+input[type="text"] {
+    width: 80%;
+    padding: 12px 15px;
+    border: 2px solid #dfe6e9;
+    border-radius: 25px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #0984e3; 
+}
+
+
+button {
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(9, 132, 227, 0.4);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #00cec9;
+    transform: translateY(-2px);
+}
+
+
+
+
+#city-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px 0 5px 0;
+    text-transform: capitalize;
+}
+
+#city-temp {
+    font-size: 48px;
+    font-weight: 300;
+    margin: 5px 0;
+    color: #0984e3;
+}
+
+#city-time {
+    font-size: 14px;
+    color: #636e72;
+    margin: 5px 0 15px 0;
+}
